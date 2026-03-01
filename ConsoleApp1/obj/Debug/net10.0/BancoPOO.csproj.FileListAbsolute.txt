@@ -1,0 +1,14 @@
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.AssemblyInfoInputs.cache
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.AssemblyInfo.cs
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.csproj.CoreCompileInputs.cache
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\bin\Debug\net10.0\BancoPOO.exe
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\bin\Debug\net10.0\BancoPOO.deps.json
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\bin\Debug\net10.0\BancoPOO.runtimeconfig.json
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\bin\Debug\net10.0\BancoPOO.dll
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\bin\Debug\net10.0\BancoPOO.pdb
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.dll
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\refint\BancoPOO.dll
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.pdb
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\BancoPOO.genruntimeconfig.cache
+C:\.Net\Mvc\BancoPOO\ConsoleApp1\obj\Debug\net10.0\ref\BancoPOO.dll

@@ -1,0 +1,2 @@
+C:\.Net\Mvc\BancoPOO\BancoPOO\obj\Debug\BancoPOO.csproj.AssemblyReference.cache
+C:\.Net\Mvc\BancoPOO\BancoPOO\obj\Debug\BancoPOO.csproj.CoreCompileInputs.cache
